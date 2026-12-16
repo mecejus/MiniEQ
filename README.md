@@ -51,3 +51,7 @@ CFFIXED_USER_HOME="$PWD/build/home" build/menutest "$PWD/build/panel"
 ```
 
 `tests/measure.m` measures the EQ curve of a running app by tapping its output while playing a quiet multitone. It has to run from an app bundle that has the audio capture permission.
+
+## License
+
+[MIT](LICENSE)
